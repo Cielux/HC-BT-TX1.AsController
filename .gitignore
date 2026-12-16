@@ -1,0 +1,4 @@
+config.json
+*.pyw
+__pycache__/
+*.lnk
