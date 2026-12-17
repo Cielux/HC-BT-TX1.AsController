@@ -3,7 +3,7 @@ from time import time
 
 import keyboard
 
-from commands import Commands
+from mode.commands import Commands
 
 
 class Controller:

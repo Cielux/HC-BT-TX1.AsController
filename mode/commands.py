@@ -5,11 +5,13 @@ from pathlib import Path
 import pynput.mouse
 from pynput.keyboard import Controller, Key
 
+from mode.base_mode import Mode
+
 keyboard = Controller()
 mouse = pynput.mouse.Controller()
 
 
-class Commands:
+class Commands(Mode):
     def __init__(self, config_dir: Path):
         self.config_path = config_dir / "config.json"
         self._reload_config()
